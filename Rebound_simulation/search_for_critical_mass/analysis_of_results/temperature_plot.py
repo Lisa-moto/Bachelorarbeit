@@ -63,7 +63,7 @@ def plot_break_years(df, save_path=None, log_color=False,
     norm = LogNorm(vmin=max(vmin, 1e-3), vmax=vmax) if log_color \
         else Normalize(vmin=vmin, vmax=vmax)
 
-    fig, axes = plt.subplots(3, 1, figsize=(10, 12), sharex=True, sharey=True,
+    fig, axes = plt.subplots(3, 1, figsize=(10, 20), sharex=True, sharey=True,
                              constrained_layout=True)
 
     for ax, angle, lab in zip(axes, ANGLES, (r"$\Psi_1$", r"$\Psi_2$", r"$\Psi_3$")):
@@ -71,12 +71,12 @@ def plot_break_years(df, save_path=None, log_color=False,
         nobreak = ok & df[angle].isna()
 
         ax.scatter(df.loc[nobreak, "sma"], df.loc[nobreak, "mass"],
-                   s=6, marker="s", color=c_nobreak, linewidths=0, rasterized=True)
+                   s=3, marker="_", color=c_nobreak, linewidths=1, rasterized=True)
         ax.scatter(df.loc[unstable, "sma"], df.loc[unstable, "mass"],
-                   s=8, marker="x", color=c_unstable, linewidths=0.5, rasterized=True)
+                   s=2, marker="x", color=c_unstable, linewidths=0.5, rasterized=True)
         sc = ax.scatter(df.loc[broke, "sma"], df.loc[broke, "mass"],
                 c=df.loc[broke, angle], cmap=cmap, norm=norm,
-                s=6, marker="s", linewidths=0, rasterized=True)
+                s=2, marker="_", linewidths=1, rasterized=True)
 
         ax.set_yscale("log")
         ax.yaxis.set_major_locator(LogLocator(base=10, numticks=20))

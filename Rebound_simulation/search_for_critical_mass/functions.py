@@ -67,6 +67,35 @@ def is_laplace_resonant(phi_deg, threshold_deg=179.0, return_diagnostics=False):
     return is_resonant
 
 
+
+def is_laplace_resonant_new(phi_deg, return_diagnostics=False):
+    phi = np.deg2rad(np.asarray(phi_deg, dtype=float))
+    phi = phi[np.isfinite(phi)]
+    if phi.size < 2:
+        raise ValueError("Mindestens 2 gültige Samples nötig.")
+
+    # Kriterium: Hat die entrollte Phase jemals einen vollen Umlauf gemacht?
+    span = np.ptp(np.unwrap(phi))
+    is_resonant = bool(span < 2 * np.pi)
+
+    # Diagnostik: Bogen, den φ auf dem Kreis überstreicht (größte Lücke)
+    s = np.sort(np.mod(phi, 2 * np.pi))
+    gaps = np.diff(np.r_[s, s[0] + 2 * np.pi])
+    arc = 2 * np.pi - gaps.max()
+    i = gaps.argmax()
+    center = (s[(i + 1) % s.size] + arc / 2) % (2 * np.pi)   # Mitte des besetzten Bogens
+
+    if return_diagnostics:
+        R = min(np.hypot(np.mean(np.sin(phi)), np.mean(np.cos(phi))), 1.0)
+        return is_resonant, {
+            "amplitude_deg": np.degrees(arc / 2),          # Halbbreite des Bogens
+            "center_angle_deg": np.degrees(center),
+            "unwrapped_span_deg": np.degrees(span),
+            "circular_std_deg": np.degrees(np.sqrt(-2 * np.log(R))) if R > 0 else np.inf,
+        }
+    return is_resonant
+
+
 ### für die CSV-Ausgabe der Simulationsergebnisse (irrelevant) ###
 
 # def init_resonance_file(path):

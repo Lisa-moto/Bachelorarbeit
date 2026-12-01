@@ -91,6 +91,18 @@ def select_masses(available, m_min=None, m_max=None, step=1, masses=None):
     return sel[::step]
 
 
+def unique_path(path):
+    """Hängt _1, _2, ... an den Dateinamen, falls die Datei schon existiert."""
+    path = Path(path)
+    if not path.exists():
+        return path
+    k = 1
+    while True:
+        candidate = path.with_name(f"{path.stem}_{k}{path.suffix}")
+        if not candidate.exists():
+            return candidate
+        k += 1
+
 # ----------------------------------------------------------------------------
 # Daten laden und Winkel berechnen
 # ----------------------------------------------------------------------------
@@ -139,7 +151,7 @@ def render_frame(years, psis, a, m, t_end=5000.0, figsize=(12, 7), dpi=100,
         ax.grid(alpha=0.25)
         ax.set_ylabel("angle (deg)", size=12)
 
-        resonant = functions.is_laplace_resonant(psis[i], threshold_deg=threshold_deg)
+        resonant = functions.is_laplace_resonant_new(psis[i])
         if resonant:
             ax.set_title(rf"$\psi_{i+1}$, resonant", size=14, color="black")
         else:
@@ -176,7 +188,7 @@ def make_video(a=None, a_index=None, out_dir=None, m_min=None, m_max=None,
 
     out_dir = Path(out_dir) if out_dir is not None else SCRIPT_DIR / "analysis_of_results/resonance_videos"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / f"video_psi_a={a:.6f}.mp4"
+    out_path = unique_path(out_dir / f"video_psi_a={a:.6f}.mp4")
 
     n_repeat = max(1, int(round(seconds_per_frame * fps)))
     writer = imageio.get_writer(str(out_path), fps=fps, codec="libx264",

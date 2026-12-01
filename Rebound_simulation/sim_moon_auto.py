@@ -102,7 +102,7 @@ incl[3] = np.deg2rad(0.31)
 incl[4] = np.deg2rad(0.323)
 incl[5] = np.deg2rad(0.523)
 
-### day zero date in JBD ###
+### day zero date in BJD ###
 date_ci = 2458354
 
 ### Calculation of initial position in orbit for each planet ###
