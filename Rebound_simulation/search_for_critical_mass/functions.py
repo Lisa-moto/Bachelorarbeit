@@ -20,7 +20,7 @@ def laplace_angles(longitude):
   return psi1, psi2, psi3
 
 
-def is_laplace_resonant(phi_deg, threshold_deg=179.0, return_diagnostics=False):
+def is_laplace_resonant_old(phi_deg, threshold_deg=179.0, return_diagnostics=False):
     """
     Prüft, ob ein Laplace-Winkel (Zeitreihe, in Grad) noch resoniert,
     d.h. librativ statt zirkulierend ist.
@@ -68,7 +68,7 @@ def is_laplace_resonant(phi_deg, threshold_deg=179.0, return_diagnostics=False):
 
 
 
-def is_laplace_resonant_new(phi_deg, return_diagnostics=False):
+def is_laplace_resonant(phi_deg, return_diagnostics=False):
     phi = np.deg2rad(np.asarray(phi_deg, dtype=float))
     phi = phi[np.isfinite(phi)]
     if phi.size < 2:
@@ -94,38 +94,6 @@ def is_laplace_resonant_new(phi_deg, return_diagnostics=False):
             "circular_std_deg": np.degrees(np.sqrt(-2 * np.log(R))) if R > 0 else np.inf,
         }
     return is_resonant
-
-
-### für die CSV-Ausgabe der Simulationsergebnisse (irrelevant) ###
-
-# def init_resonance_file(path):
-#     """Öffnet die Resonanz-Ausgabedatei neu und schreibt den Header."""
-#     f = open(path, 'w')
-#     f.write("sma,psi1_break_mass,psi1_break_year,psi2_break_mass,psi2_break_year,psi3_break_mass,psi3_break_year\n")
-#     f.flush()
-#     return f
-
-
-# def init_instability_file(path):
-#     """Öffnet die Instabilitäts-Ausgabedatei neu und schreibt den Header."""
-#     f = open(path, 'w')
-#     f.write("reason,year,sma,mass\n")
-#     f.flush()
-#     return f
-    
-# def write_resonance_row(f, sma, psi1_mass, psi1_year, psi2_mass, psi2_year, psi3_mass, psi3_year):
-#     f.write(
-#         f"{_fmt(sma, 3)},"
-#         f"{_fmt(psi1_mass)},{_fmt(psi1_year, 2)},"
-#         f"{_fmt(psi2_mass)},{_fmt(psi2_year, 2)},"
-#         f"{_fmt(psi3_mass)},{_fmt(psi3_year, 2)}\n"
-#     )
-#     f.flush()
-
-
-# def write_instability_row(f, reason, year, sma, mass):
-#     f.write(f"{reason},{year:.4f},{_fmt(sma, 3)},{_fmt(mass)}\n")
-#     f.flush()
 
 
 def _fmt(x, decimals=9):

@@ -89,3 +89,6 @@
 2026-12-02T13:58:17.327Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
 2026-12-02T13:58:17.327Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 17ms) from https://github.com
 2026-12-02T13:58:17.327Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-02T14:49:57.836Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
+2026-12-02T14:49:57.933Z [INFO] [rust:rmcp::transport::streamable_http_client] delete session success
+2026-12-02T18:04:19.089Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}

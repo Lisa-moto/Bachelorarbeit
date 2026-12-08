@@ -15,7 +15,7 @@ R_sun = 696340000
 AU = 1.5e11
 Rstar = 0.651*R_sun
 
-Ndays=5000*365.25
+Ndays=500*365.25
 orbit_time = 365.25
 day_in_second = 60*60*24
 Nsteps = 100000
@@ -98,8 +98,8 @@ incl[5] = np.deg2rad(0.523)
 
 
 # moon parameters
-host_planet_index = 2  # b=0; c=1; d=2; e=3; f=4; g=5
-a_moon = 0.112*Rh[host_planet_index]    # semi-major axis of the moon
+host_planet_index = 5  # b=0; c=1; d=2; e=3; f=4; g=5
+a_moon = 0.053*Rh[host_planet_index]    # semi-major axis of the moon
 moon_mass = 0.00001*masses[host_planet_index+1]  # for mass, add 1 to planet_index
 r_moon = 0.0001*Rh[host_planet_index]  # radius of the moon
 inc_moon = incl[host_planet_index]  # inclination of the moon's orbit; same as inclination of host planet
@@ -144,7 +144,7 @@ def setupSimulation(a=a_moon_short, m=m_moon_short):
   sim.add(TOI178_g)
   
   # TODO: selecet here the host planet for the moon as primary
-  TOI178_moon = rebound.Particle(simulation=sim,primary=TOI178_d,m=moon_mass, r=r_moon, a=a_moon, inc=inc_moon)
+  TOI178_moon = rebound.Particle(simulation=sim,primary=TOI178_g,m=moon_mass, r=r_moon, a=a_moon, inc=inc_moon)
 
   sim.add(TOI178_moon)
   
@@ -237,7 +237,7 @@ def safe_data(ecc, sma, inc, omega, longitude, orbital_node, xyz_host_planet, xy
   np.savetxt(f'{output_dir}/xyz_host_planet_a={a}_m={m}.txt', xyz_host_planet)
   np.savetxt(f'{output_dir}/xyz_moon_a={a}_m={m}.txt', xyz_moon)
 
-safe_data(ecc, sma, inc, omega, longitude, orbital_node, xyz_host_planet, xyz_moon, a=a_moon_short, m=m_moon_short)
+#safe_data(ecc, sma, inc, omega, longitude, orbital_node, xyz_host_planet, xyz_moon, a=a_moon_short, m=m_moon_short)
 
 t1 = time.time()
 print(f"Laufzeit: {(t1 - t0)/60:.2f} Minuten")

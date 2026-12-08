@@ -78,11 +78,12 @@ P[4] = 15.231915*day_in_second
 P[5] = 20.70950*day_in_second
 
 ### Zeitliche Auflösung: 3 Datenpunkte pro Orbit des äußersten Planeten (g) ###
+# TODO: anpassen je nach host planet
 POINTS_PER_OUTER_ORBIT = 3
 output_dt = P[5] / POINTS_PER_OUTER_ORBIT          # Sekunden zwischen zwei Ausgabepunkten
 Nsteps = int(round(Ndays*day_in_second / output_dt)) + 1
 times = np.linspace(0, Ndays*day_in_second, Nsteps)
-timestep = (times[2]-times[1])
+timestep = (times[1]-times[0])
 
 # Transit time in the observation
 T0 = np.zeros(6)
