@@ -1,0 +1,79 @@
+2026-12-09T10:08:30.713Z [INFO] Native runtime logging initialized
+2026-12-09T10:08:30.722Z [WARNING] [rust:standalone_host::standalone::transport] Unable to locate runtime-bundled skills beside the native runtime
+2026-12-09T10:08:31.213Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.213Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] server policy: none for this account (404: no configured policy) from https://github.com
+2026-12-09T10:08:31.214Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.257Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.257Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 56ms) from https://github.com
+2026-12-09T10:08:31.257Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.267Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.267Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 69ms) from https://github.com
+2026-12-09T10:08:31.267Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.305Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.305Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 106ms) from https://github.com
+2026-12-09T10:08:31.305Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.554Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.554Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 354ms) from https://github.com
+2026-12-09T10:08:31.554Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] server policy fetch skipped: no authenticated GitHub host available
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] server policy fetch skipped: no authenticated GitHub host available
+2026-12-09T10:08:31.886Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:31.887Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:31.887Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] server policy fetch skipped: no authenticated GitHub host available
+2026-12-09T10:08:31.887Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:32.301Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:32.301Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 1102ms) from https://github.com
+2026-12-09T10:08:32.301Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:32.343Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:32.343Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 1144ms) from https://github.com
+2026-12-09T10:08:32.343Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:32.432Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-09T10:08:32.451Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy absent)
+2026-12-09T10:08:32.454Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch starting for account https://github.com/Lisa-moto
+2026-12-09T10:08:32.456Z [WARNING] [rust:copilot_runtime::session::api_session_options_update] Failed to reload managed hooks after enabling managed settings {"error":"no hook session for session id ******"}
+2026-12-09T10:08:32.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:32.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 1259ms) from https://github.com
+2026-12-09T10:08:32.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:32.460Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-09T10:08:32.466Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch complete for https://github.com/Lisa-moto: bypassDisabled=false, serverFetchFailed=false, serverResolution=FreshCache, serverRetryableFailure=false, deviceLoadFailed=false
+2026-12-09T10:08:32.466Z [INFO] [rust:rt_tgrep] tgrep status changed {"status":"server-not-running"}
+2026-12-09T10:08:32.471Z [WARNING] [rust:events_engine::host_delivery] event was not delivered to its registered session host {"error":"GenericFailure, no session host is registered for session ******"}
+2026-12-09T10:08:32.723Z [INFO] SDK session attached: sha256:41f612cd5425aede7833770932c71c743796b77d103b73b0eb519bb5e8c4be20
+2026-12-09T10:08:32.792Z [INFO] [rust:otel] OTel session policy applied
+2026-12-09T10:08:33.612Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:33.612Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 2413ms) from https://github.com
+2026-12-09T10:08:33.612Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:33.809Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
+2026-12-09T10:08:33.820Z [WARNING] [rust:mcp::client] server/discover failed; retrying with legacy initialize {"error":"Client error: request failed: error sending request for url (http://localhost:42367/stream)"}
+2026-12-09T10:08:34.268Z [ERROR] [rust:mcp_discovery::github_configuration] failed to configure GitHub MCP server after authentication {"error":"MCP session host was replaced during reload"}
+2026-12-09T10:08:35.050Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:35.050Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 3851ms) from https://github.com
+2026-12-09T10:08:35.050Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:35.061Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:35.061Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 3862ms) from https://github.com
+2026-12-09T10:08:35.061Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:35.070Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-09T10:08:35.078Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy absent)
+2026-12-09T10:08:35.078Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch starting for account https://github.com/Lisa-moto
+2026-12-09T10:08:35.078Z [WARNING] [rust:copilot_runtime::session::api_session_options_update] Failed to reload managed hooks after enabling managed settings {"error":"no hook session for session id ******"}
+2026-12-09T10:08:35.080Z [INFO] [rust:rt_tgrep] tgrep status changed {"status":"server-not-running"}
+2026-12-09T10:08:35.080Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:35.080Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 3881ms) from https://github.com
+2026-12-09T10:08:35.080Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:35.080Z [INFO] [rust:permission_configuration_runtime::implementation] [managedSettings] applied: no bypass restriction in force (managed policy present but does not disable bypass)
+2026-12-09T10:08:35.081Z [INFO] [rust:native_managed_settings::implementation] [managedSettings] self-fetch complete for https://github.com/Lisa-moto: bypassDisabled=false, serverFetchFailed=false, serverResolution=FreshCache, serverRetryableFailure=false, deviceLoadFailed=false
+2026-12-09T10:08:35.081Z [WARNING] [rust:events_engine::host_delivery] event was not delivered to its registered session host {"error":"GenericFailure, no session host is registered for session ******"}
+2026-12-09T10:08:35.134Z [INFO] SDK session attached: sha256:41f612cd5425aede7833770932c71c743796b77d103b73b0eb519bb5e8c4be20
+2026-12-09T10:08:35.143Z [INFO] [rust:otel] OTel session policy applied
+2026-12-09T10:08:35.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
+2026-12-09T10:08:35.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 4260ms) from https://github.com
+2026-12-09T10:08:35.458Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false
+2026-12-09T10:08:35.477Z [WARNING] [rust:mcp::client] server/discover failed; retrying with legacy initialize {"error":"Client error: request failed: error sending request for url (http://localhost:42367/stream)"}
+2026-12-09T10:08:35.991Z [WARNING] [rust:mcp::client] server/discover failed; retrying with legacy initialize {"error":"Client error: request failed: error sending request for url (http://localhost:42367/stream)"}
+2026-12-09T10:08:36.474Z [WARNING] [rust:copilot_runtime::session::native_message_turn] turn model is in neither the picker nor the unfiltered catalog, nor the session's excluded-model capture; falling back to default capabilities and the chat-completions wire {"model":"auto","latest_model_list_fetch_succeeded":true,"picker_models":0,"unfiltered_models":26,"catalog_only_models":6}
+2026-12-09T10:08:36.994Z [WARNING] [rust:mcp::client] server/discover failed; retrying with legacy initialize {"error":"Client error: request failed: error sending request for url (http://localhost:42367/stream)"}
+2026-12-09T10:08:38.233Z [INFO] [rust:tool_handlers::api::memory] Memory enablement check: enabled
+2026-12-09T10:13:35.584Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}

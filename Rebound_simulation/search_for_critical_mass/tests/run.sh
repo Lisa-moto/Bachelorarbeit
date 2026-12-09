@@ -6,8 +6,8 @@
 #SBATCH --mem=4gb
 #SBATCH --array=0-2
 #SBATCH --requeue
-#SBATCH --output=logs/test_%A_%a.out
-#SBATCH --error=logs/test_%A_%a.err
+#SBATCH --output=logs_planet_d/test_%A_%a.out
+#SBATCH --error=logs_planet_d/test_%A_%a.err
 #SBATCH --mail-type=FAIL,TIME_LIMIT,REQUEUE,END
 #SBATCH --mail-user=lisa-marie.imhof@student.uni-tuebingen.de
 
@@ -17,4 +17,4 @@ module load devel/miniforge
 conda activate main
 
 export OMP_NUM_THREADS=1
-python -u stability_test.py "${SLURM_ARRAY_TASK_ID}"
+python -u test_planet_d.py "${SLURM_ARRAY_TASK_ID}"

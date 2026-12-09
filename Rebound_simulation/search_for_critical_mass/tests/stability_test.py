@@ -16,9 +16,8 @@ planet_letters = {0: "b", 1: "c", 2: "d", 3: "e", 4: "f", 5: "g"}
 # Die 3 zu testenden Halbachsen (in Einheiten von R_Hill) hier eintragen:
 TEST_SMA_VALUES = [0.1, 0.25, 0.4]   # <- anpassen
 
-# Jede vierte Masse des vollen Arrays
-MASS_STEP = 4
-masses_to_test = functions.build_mass_array(points_per_decade=100)[::MASS_STEP]
+MASS_STEP=4
+masses_to_test = functions.build_mass_array(log_end=0.05, points_per_decade=100)[::MASS_STEP]
 # ---------------------------------------------------------------------------
 
 # Index in TEST_SMA_VALUES wird von aussen übergeben (SLURM_ARRAY_TASK_ID, 0-2)

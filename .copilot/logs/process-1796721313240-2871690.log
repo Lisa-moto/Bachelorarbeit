@@ -119,3 +119,4 @@
 2026-12-08T13:03:33.997Z [INFO] [rust:tool_handlers::api::memory] Memory enablement check: enabled
 2026-12-08T13:08:31.709Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
 2026-12-08T13:08:31.829Z [INFO] [rust:rmcp::transport::streamable_http_client] delete session success
+2026-12-08T16:35:58.649Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}
