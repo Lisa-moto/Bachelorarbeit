@@ -66,3 +66,4 @@
 2026-12-09T12:00:21.577Z [WARNING] [rust:copilot_runtime::session::native_message_turn] turn model is in neither the picker nor the unfiltered catalog, nor the session's excluded-model capture; falling back to default capabilities and the chat-completions wire {"model":"auto","latest_model_list_fetch_succeeded":true,"picker_models":0,"unfiltered_models":26,"catalog_only_models":6}
 2026-12-09T12:00:23.051Z [INFO] [rust:tool_handlers::api::memory] Memory enablement check: enabled
 2026-12-09T12:05:20.594Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
+2026-12-09T17:12:15.058Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}

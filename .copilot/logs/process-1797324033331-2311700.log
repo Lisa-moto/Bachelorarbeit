@@ -1,0 +1,3 @@
+2026-12-15T08:40:33.369Z [INFO] Native runtime logging initialized
+2026-12-15T08:40:33.471Z [WARNING] [rust:standalone_host::standalone::transport] Unable to locate runtime-bundled skills beside the native runtime
+2026-12-15T08:40:33.596Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}

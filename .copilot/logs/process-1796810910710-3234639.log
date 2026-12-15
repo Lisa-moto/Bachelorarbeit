@@ -77,3 +77,4 @@
 2026-12-09T10:08:36.994Z [WARNING] [rust:mcp::client] server/discover failed; retrying with legacy initialize {"error":"Client error: request failed: error sending request for url (http://localhost:42367/stream)"}
 2026-12-09T10:08:38.233Z [INFO] [rust:tool_handlers::api::memory] Memory enablement check: enabled
 2026-12-09T10:13:35.584Z [INFO] [rust:copilot_runtime::session::registry] Closed interrupted sub-agent records on resume {"closed":0,"dangling":0}
+2026-12-09T14:13:54.790Z [WARNING] [rust:standalone_host::standalone] Standalone JSON-RPC one-way host call failed {"error":"Standalone server does not support host call 'lifecycle_server_shutdown_finalize'"}
