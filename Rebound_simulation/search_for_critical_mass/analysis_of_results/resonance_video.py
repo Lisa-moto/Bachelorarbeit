@@ -151,7 +151,7 @@ def render_frame(years, psis, a, m, t_end=5000.0, figsize=(12, 7), dpi=100,
         ax.grid(alpha=0.25)
         ax.set_ylabel("angle (deg)", size=12)
 
-        resonant = functions.is_laplace_resonant_new(psis[i])
+        resonant = functions.is_laplace_resonant(psis[i])
         if resonant:
             ax.set_title(rf"$\psi_{i+1}$, resonant", size=14, color="black")
         else:
