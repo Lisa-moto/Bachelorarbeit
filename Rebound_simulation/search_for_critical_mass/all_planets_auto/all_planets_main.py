@@ -22,10 +22,10 @@ PLANET_ORDER = [0, 1, 2, 3, 5, 4]      # f (=4) zuletzt
 M_CRIT = {
     0: 1e-5,   # b   <- anpassen
     1: 1e-5,   # c
-    2: 1e-5,   # d
+    2: 1e-3,   # d
     3: 1e-5,   # e
-    4: 1e-5,   # f
-    5: 1e-5,   # g
+    4: 5e-4,   # f
+    5: 1e-3,   # g
 }
 
 SINGLE_CHUNK = 20      # so viele Einzelmassen werden pro Lock/Task zusammengefasst

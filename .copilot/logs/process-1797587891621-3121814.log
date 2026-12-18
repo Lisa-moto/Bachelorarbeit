@@ -1230,3 +1230,4 @@
 2026-12-18T16:06:24.965Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] device MDM: no policy present on this device
 2026-12-18T16:06:24.965Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 763965ms) from https://github.com
 2026-12-18T16:06:24.965Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false, policyHelperDiagnostics=0
+2026-12-18T16:16:25.015Z [INFO] [rust:rt_primitives::process_spawn::launch] Process launched {"program":"gsettings","pid":773354}
