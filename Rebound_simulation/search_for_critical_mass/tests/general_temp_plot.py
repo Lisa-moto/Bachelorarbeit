@@ -12,7 +12,7 @@ from pathlib import Path
 # Konfiguration
 # -----------------------------------------------------------------------------
 
-HOST_PLANET_INDEX = 5  # 0=b, 1=c, 2=d, 3=e, 4=f, 5=g (wie in der Simulations-Main)
+HOST_PLANET_INDEX = 0  # 0=b, 1=c, 2=d, 3=e, 4=f, 5=g (wie in der Simulations-Main)
 PLANET_LETTERS = {0: "b", 1: "c", 2: "d", 3: "e", 4: "f", 5: "g"}
 LETTER = PLANET_LETTERS[HOST_PLANET_INDEX]
 
@@ -77,6 +77,8 @@ def plot_break_years(df, save_path=None, log_color=False,
 
     fig, axes = plt.subplots(3, 1, figsize=(8, 16), sharex=True, sharey=True,
                              constrained_layout=True)
+    
+    fig.suptitle(f"Resonance breaking for planet {LETTER}")
 
     S = 250  # breite Marker, da nur wenige sma-Werte
 
