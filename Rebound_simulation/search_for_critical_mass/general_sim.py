@@ -240,7 +240,7 @@ def simulation(sim, host_planet_idx):
       print("The time is %5d years "% (t/(60*60*24*365.25)))
 
 
-  # Abschluss-Check (nach 5000 Jahren): Winkel, die bis hierhin noch nicht als gebrochen
+  # Abschluss-Check (nach 5500 Jahren): Winkel, die bis hierhin noch nicht als gebrochen
   # markiert wurden, final anhand der vollständigen (bzw. bis zum frühen
   # Abbruch vorhandenen) Zeitreihe prüfen
   end_year = times[-1] / day_in_second / 365.25

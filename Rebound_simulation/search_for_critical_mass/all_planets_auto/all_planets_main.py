@@ -20,12 +20,12 @@ PLANET_ORDER = [0, 1, 2, 3, 5, 4]      # f (=4) zuletzt
 # EIN m_crit pro Planet (für alle sma's). Massen >= m_crit -> Kette (aufsteigend,
 # Abbruch wenn alle 3 Winkel gebrochen), Massen < m_crit -> Einzelläufe.
 M_CRIT = {
-    0: 1e-5,   # b   <- anpassen
-    1: 1e-5,   # c
-    2: 1e-3,   # d
-    3: 1e-5,   # e
-    4: 5e-4,   # f
-    5: 1e-3,   # g
+    0: 5e-3,   # b   <- anpassen
+    1: 5e-3,   # c
+    2: 5e-3,   # d
+    3: 3e-3,   # e
+    4: 2e-3,   # f
+    5: 5e-3,   # g
 }
 
 SINGLE_CHUNK = 20      # so viele Einzelmassen werden pro Lock/Task zusammengefasst

@@ -12,7 +12,7 @@ from pathlib import Path
 # Konfiguration
 # -----------------------------------------------------------------------------
 
-HOST_PLANET_INDEX = 0  # 0=b, 1=c, 2=d, 3=e, 4=f, 5=g (wie in der Simulations-Main)
+HOST_PLANET_INDEX = 3  # 0=b, 1=c, 2=d, 3=e, 4=f, 5=g (wie in der Simulations-Main)
 PLANET_LETTERS = {0: "b", 1: "c", 2: "d", 3: "e", 4: "f", 5: "g"}
 LETTER = PLANET_LETTERS[HOST_PLANET_INDEX]
 
@@ -25,7 +25,7 @@ LOG_DIR = RUN_DIR / "progress_logs"
 LOG_GLOB = "progress_a=*.log"
 LOG_DELIM = ";"
 
-OUT_PATH = SCRIPT_DIR / "Plots_mass_test" / f"mass_temperature_test_planet_{LETTER}.png"
+OUT_PATH = SCRIPT_DIR / "Plots_mass_test" / f"mass_temp_test_planet_{LETTER}.png"
 
 ANGLES = ("psi1", "psi2", "psi3")
 
@@ -113,7 +113,8 @@ def plot_break_years(df, save_path=None, log_color=False,
         Line2D([], [], marker="s", ls="", color=c_nobreak, label="no break"),
         Line2D([], [], marker="x", ls="", color=c_unstable, label="unstable"),
     ]
-    axes[0].legend(handles=handles, loc="upper left", fontsize=8, framealpha=0.9)
+    fig.legend(handles=handles, loc="upper left", ncol=1,
+           fontsize=8, framealpha=0.9)
 
     if save_path is not None:
         Path(save_path).parent.mkdir(parents=True, exist_ok=True)

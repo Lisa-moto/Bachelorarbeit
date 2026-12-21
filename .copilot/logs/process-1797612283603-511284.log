@@ -365,3 +365,10 @@
 2026-12-18T16:44:54.380Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] confirmed no policy served from fresh cache (age 3073380ms) from https://github.com
 2026-12-18T16:44:54.380Z [INFO] [rust:rt_managed_settings_ingest] [managedSettings] effective policy resolved: source=none, bypassDisabled=false, serverFetchFailed=false, policyHelperConfigured=false, policyHelperAuthority=none, deviceLoadFailed=false, policyHelperFailed=false, policyHelperFailClosed=false, policyHelperContributedSandbox=false, policyHelperDiagnostics=0
 2026-12-18T16:45:14.606Z [INFO] [rust:rt_primitives::process_spawn::launch] Process launched {"program":"gsettings","pid":512929}
+2026-12-18T16:46:19.654Z [INFO] [rust:standalone_host::standalone::session_store_tracking] Session store shutdown phase {"phase":"worker_join"}
+2026-12-18T16:46:19.654Z [INFO] [rust:standalone_host::standalone::session_store_tracking] Session store shutdown phase {"phase":"worker_join_complete"}
+2026-12-18T16:46:19.654Z [INFO] [rust:standalone_host::standalone::session_store_tracking] Session store shutdown phase {"phase":"close"}
+2026-12-18T16:46:19.654Z [INFO] [rust:standalone_host::standalone::session_store_tracking] Session store shutdown phase {"phase":"close_complete"}
+2026-12-18T16:46:19.661Z [WARNING] [rust:copilot_runtime::protocol::jsonrpc::engine] failed to remove SDK hook callback registration {"error":"GenericFailure, Hook processor is not configured for session id: 5f52f3f0-dd3a-4f48-996b-262f9d0273bd","native_session_id":"5f52f3f0-dd3a-4f48-996b-262f9d0273bd","owner_id":"connection:1","registration_id":2}
+2026-12-18T16:46:19.686Z [INFO] [rust:rt_primitives::process_spawn::launch] Process launched {"program":"gsettings","pid":515564}
+2026-12-18T16:50:49.663Z [INFO] [rust:rt_primitives::process_spawn::launch] Process launched {"program":"gsettings","pid":525793}

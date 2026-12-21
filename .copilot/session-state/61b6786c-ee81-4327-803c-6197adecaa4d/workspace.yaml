@@ -1,4 +1,4 @@
-id: 5f52f3f0-dd3a-4f48-996b-262f9d0273bd
+id: 61b6786c-ee81-4327-803c-6197adecaa4d
 cwd: /home/tu/tu_tu/tu_zxown31
 git_root: /home/tu/tu_tu/tu_zxown31
 repository: Lisa-moto/Bachelorarbeit
@@ -6,8 +6,9 @@ host_type: github
 branch: main
 client_name: vscode-agent-host
 last_client_name: vscode-agent-host
+name: was war bei der legende nochmal der befehl dass die location automatisch gewählt wird?
 user_named: false
 summary_count: 0
 fork_count: 0
-created_at: 2026-12-18T16:44:48.010Z
-updated_at: 2026-12-18T16:44:48.197Z
+created_at: 2026-12-21T12:36:39.572Z
+updated_at: 2026-12-21T12:36:52.903Z
