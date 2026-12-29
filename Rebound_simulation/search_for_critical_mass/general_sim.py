@@ -147,13 +147,6 @@ def setupSimulation(a, m, host_planet_idx):
   TOI178_f = rebound.Particle(simulation=sim,primary=TOI178,m=masses[5], P=P[4], l=lambd[4],r=R[4],inc=incl[4])
   TOI178_g = rebound.Particle(simulation=sim,primary=TOI178,m=masses[6], P=P[5], l=lambd[5],r=R[5],inc=incl[5])
   
-  sim.add(TOI178_b)
-  sim.add(TOI178_c)
-  sim.add(TOI178_d)
-  sim.add(TOI178_e)
-  sim.add(TOI178_f)
-  sim.add(TOI178_g)
-  
   
   planet_letters = {0: "b", 1: "c", 2: "d", 3: "e", 4: "f", 5: "g"}
   planet_particles = {
@@ -165,15 +158,37 @@ def setupSimulation(a, m, host_planet_idx):
       "g": TOI178_g,
   }
   
-  # Mond zu host planet hinzufügen
-  TOI178_moon = rebound.Particle(simulation=sim,primary=planet_particles[planet_letters[host_planet_idx]],m=moon_mass, r=r_moon, a=a_moon, inc=inc_moon)
+  # Mond relativ zum Host-Planeten erzeugen (Host ist noch nicht in sim)
+  host = planet_particles[planet_letters[host_planet_idx]]
+  TOI178_moon = rebound.Particle(simulation=sim, primary=host, m=moon_mass, r=r_moon, a=a_moon, inc=inc_moon)
 
+  # Schwerpunkt von Host+Mond zurück auf die Soll-Bahn des Planeten schieben.
+  # Beide werden um denselben Vektor verschoben, die Relativbahn bleibt unverändert.
+  mu = moon_mass / (host.m + moon_mass)
+  for attr in ("x", "y", "z", "vx", "vy", "vz"):
+      shift = mu * (getattr(TOI178_moon, attr) - getattr(host, attr))
+      setattr(host, attr, getattr(host, attr) - shift)
+      setattr(TOI178_moon, attr, getattr(TOI178_moon, attr) - shift)
+  
+  sim.add(TOI178_b)
+  sim.add(TOI178_c)
+  sim.add(TOI178_d)
+  sim.add(TOI178_e)
+  sim.add(TOI178_f)
+  sim.add(TOI178_g)
   sim.add(TOI178_moon)
   
 
   sim.move_to_com()
   
   return sim
+
+
+def barycenter(p1, p2):
+  M = p1.m + p2.m
+  c = {k: (p1.m*getattr(p1, k) + p2.m*getattr(p2, k)) / M
+       for k in ("x", "y", "z", "vx", "vy", "vz")}
+  return rebound.Particle(m=M, **c)
 
 
 def simulation(sim, host_planet_idx):
@@ -202,13 +217,20 @@ def simulation(sim, host_planet_idx):
     N = sim.N
     ps = sim.particles
 
-    for j in range(1, N):
-      ecc[i, j-1] = ps[j].e
-      sma[i, j-1] = ps[j].a / AU
-      longitude[i, j-1] = ps[j].l
-
     idx_host_planet = host_planet_idx + 1   # Index des Host-Planeten in sim.particles
     idx_moon = 7
+    star = ps[0]
+
+    # Planeten heliozentrisch auslesen; beim Host zählt Planet+Mond als ein Körper
+    for j in range(1, 7):
+      if j == idx_host_planet:
+        body = barycenter(ps[j], ps[idx_moon])
+      else:
+        body = ps[j]
+      op = body.orbit(primary=star, G=sim.G)
+      ecc[i, j-1] = op.e
+      sma[i, j-1] = op.a / AU
+      longitude[i, j-1] = op.l
 
     o = ps[idx_moon].orbit(primary=ps[idx_host_planet])
     ecc[i, idx_moon-1] = o.e

@@ -134,6 +134,8 @@ def run_one(p, ai, idx):
     # Ergebnisdatei zuletzt schreiben: sie ist die "fertig"-Markierung
     rf.parent.mkdir(parents=True, exist_ok=True)
     functions.atomic_write_text(rf, ";".join(fields) + "\n")
+    print(f"[{WORKER}] -> Lauf fertig: planet {PLANET_LETTERS[p]} "
+          f"a={a:.6f} m={m:.6e} (status={fields[2]})", flush=True)
     return fields
 
 
