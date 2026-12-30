@@ -20,7 +20,7 @@ class SimulationInstabilityError(Exception):
 M_E=5.972e24
 M_S=1.989e30
 R_sun = 696340000
-AU = 1.5e11
+AU = 1.496e11
 Rstar = 0.651*R_sun
 
 Ndays=5500*365.25
@@ -99,7 +99,7 @@ incl[1] = np.deg2rad(0)
 incl[2] = np.deg2rad(0.18)
 incl[3] = np.deg2rad(0.31)
 incl[4] = np.deg2rad(0.323)
-incl[5] = np.deg2rad(0.523)
+incl[5] = np.deg2rad(0.423)
 
 ### day zero date in JBD ###
 date_ci = 2458354

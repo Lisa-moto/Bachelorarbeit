@@ -1,12 +1,12 @@
 {
-  "socketPath": "/tmp/mcp-rfStep/mcp.sock",
+  "socketPath": "/tmp/mcp-r0mLuy/mcp.sock",
   "scheme": "unix",
   "headers": {
-    "Authorization": "Nonce 9277a34d-f8ec-4316-8541-315e525fee28"
+    "Authorization": "Nonce 6e163572-e603-4a40-ab4b-e34a8c4a288b"
   },
-  "pid": 62031,
+  "pid": 1328613,
   "ideName": "Visual Studio Code",
-  "timestamp": 1798538466466,
+  "timestamp": 1798629151139,
   "workspaceFolders": [
     "/home/tu/tu_tu/tu_zxown31"
   ],

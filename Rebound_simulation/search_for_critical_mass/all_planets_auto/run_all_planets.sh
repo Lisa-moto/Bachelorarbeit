@@ -8,7 +8,7 @@
 #SBATCH --requeue
 #SBATCH --output=logs_moon_all/w_%A_%a.out
 #SBATCH --error=logs_moon_all/w_%A_%a.err
-#SBATCH --mail-type=FAIL,TIME_LIMIT,REQUEUE
+#SBATCH --mail-type=FAIL,TIME_LIMIT,REQUEUE,END
 #SBATCH --mail-user=lisa-marie.imhof@student.uni-tuebingen.de
 
 cd "$SLURM_SUBMIT_DIR"
